@@ -1,0 +1,17 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /products/{allPaths=**} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /categories/{allPaths=**} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /banners/{allPaths=**} {
+      allow read: if true;
+      allow write: if false;
+    }
+  }
+}

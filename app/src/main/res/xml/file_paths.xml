@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Cache dir for shared product images -->
+    <cache-path
+        name="shared_images"
+        path="shared/" />
+    <external-cache-path
+        name="external_shared_images"
+        path="shared/" />
+    <!-- Internal files for downloaded images -->
+    <files-path
+        name="product_images"
+        path="products/" />
+</paths>

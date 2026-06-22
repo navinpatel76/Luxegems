@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Luxegems</string>
+    <string name="google_maps_key">YOUR_GOOGLE_MAPS_API_KEY</string>
+    <string name="privacy_policy_url">https://luxegems.com/privacy</string>
+    <string name="terms_url">https://luxegems.com/terms</string>
+    <string name="play_store_url">https://play.google.com/store/apps/details?id=com.navin.luxegems</string>
+    <string name="share_message">Discover exquisite fine jewelry with LuxeGems — curated rings, necklaces, and bridal collections.</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- LuxeGems brand palette -->
+    <color name="navy">#FF1A1A4E</color>
+    <color name="rose_gold">#FFC9956C</color>
+    <color name="ivory">#FFF8F4EF</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

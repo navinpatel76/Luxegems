@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Firebase Remote Config default values.
+    Load in code: remoteConfig.setDefaultsAsync(R.xml.remote_config_defaults)
+-->
+<defaultsMap>
+    <entry>
+        <key>store_name</key>
+        <value>LuxeGems</value>
+    </entry>
+    <entry>
+        <key>store_tagline</key>
+        <value>Curated Fine Jewelry</value>
+    </entry>
+    <entry>
+        <key>store_phone</key>
+        <value>+91 98765 43210</value>
+    </entry>
+    <entry>
+        <key>store_whatsapp</key>
+        <value>919876543210</value>
+    </entry>
+    <entry>
+        <key>store_email</key>
+        <value>hello@luxegems.com</value>
+    </entry>
+    <entry>
+        <key>store_address</key>
+        <value>123 Jewelry Lane, Mumbai, India</value>
+    </entry>
+    <entry>
+        <key>store_hours</key>
+        <value>Mon–Sat 10:00 AM – 8:00 PM</value>
+    </entry>
+    <entry>
+        <key>store_map_lat</key>
+        <value>19.0760</value>
+    </entry>
+    <entry>
+        <key>store_map_lng</key>
+        <value>72.8777</value>
+    </entry>
+    <entry>
+        <key>store_story</key>
+        <value>Since 1998, LuxeGems has curated exceptional fine jewelry for discerning collectors. Our master craftsmen blend traditional techniques with contemporary design, creating pieces that become treasured heirlooms.</value>
+    </entry>
+    <entry>
+        <key>store_certifications</key>
+        <value>BIS Hallmark|GIA Certified</value>
+    </entry>
+    <entry>
+        <key>store_instagram</key>
+        <value>https://instagram.com/luxegems</value>
+    </entry>
+    <entry>
+        <key>store_facebook</key>
+        <value>https://facebook.com/luxegems</value>
+    </entry>
+    <entry>
+        <key>store_youtube</key>
+        <value>https://youtube.com/@luxegems</value>
+    </entry>
+    <entry>
+        <key>currency_symbol</key>
+        <value>₹</value>
+    </entry>
+    <entry>
+        <key>min_order_amount</key>
+        <value>5000</value>
+    </entry>
+    <entry>
+        <key>show_prices</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>catalog_sync_interval_hours</key>
+        <value>6</value>
+    </entry>
+    <entry>
+        <key>featured_category_id</key>
+        <value>rings</value>
+    </entry>
+    <entry>
+        <key>maintenance_mode</key>
+        <value>false</value>
+    </entry>
+    <entry>
+        <key>maintenance_message</key>
+        <value>We are updating our collection. Please check back soon.</value>
+    </entry>
+    <entry>
+        <key>min_app_version</key>
+        <value>1</value>
+    </entry>
+    <entry>
+        <key>min_app_version_name</key>
+        <value>1.0</value>
+    </entry>
+</defaultsMap>
